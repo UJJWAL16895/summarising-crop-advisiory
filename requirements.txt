@@ -2,8 +2,7 @@ streamlit
 transformers
 torch
 pdfplumber
-beautifulsoup4
-fastapi
-uvicorn
-python-multipart
 gTTS
+pandas
+# Optional: pin versions if needed to avoid conflicts
+# numpy<2
